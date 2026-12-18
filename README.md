@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Leya 👋
 
-<!--
-**trisolnce/trisolnce** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Screenwriter & app maker.** I write films and series — and I build Android apps and websites that solve real everyday problems (sometimes with a bit of dark humor).
 
-Here are some ideas to get you started:
+## 📱 My apps
+- 💊 **Mama's health** — a game-like health diary for parents, inspired by Duolingo
+- 📝 **AOL** — a darkly funny tracker for people who hurt you, with ratings and an "I forgave" status
+- 🗂 **Plani · Diary · Finance** — personal planner, notebook-diary and multi-currency money tracker
+- 🚧 **Coming soon:** an app for hospital patients · a website for screenwriters · piggy bank for kids
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 What I can build for you
+- Apps (APK)
+- Websites & landing pages
+- Product & marketing thinking — 8 years in fintech, logistics, health and B2B SaaS
+
+## 📫 Let's talk
+Open for freelance projects ✨
+Email: le.charyeva@gmail.com · Threads: @trisolnce
