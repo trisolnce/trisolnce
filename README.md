@@ -11,7 +11,7 @@
 ## 🛠 What I can build for you
 - Apps (APK)
 - Websites & landing pages
-- Product & marketing thinking — 8 years in fintech, logistics, health and B2B SaaS
+- Product & marketing thinking - 8 years in fintech, logistics, health and B2B SaaS
 
 ## 📫 Let's talk
 Open for freelance projects ✨
